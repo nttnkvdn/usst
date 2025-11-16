@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Юридическая поддержка</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+    <div class="logo">
+        <i class="fas fa-balance-scale"></i> Юридическая поддержка 
+      </div>
+
+      <nav>
+        <a href="index.html">Главная</a>
+        <a href="index(1).html">Услуги</a>
+        
+      </nav>
+      <div class="contact-info">
+        <a href="tel:83833885534">8 (383) 388-55-34</a>
+        <span>Горячая линия 24/7</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Юридическая помощь гражданам и юр. лицам</h1>
+      <ul class="features">
+        <li>
+          <i class="fas fa-check"></i>
+          Бесплатная консультация юриста 24/7
+        </li>
+        <li>
+          <i class="fas fa-check"></i>
+          Гарантируем 100% конфиденциальность
+        </li>
+        <li>
+          <i class="fas fa-check"></i>
+          Высококвалифицированные юристы и адвокаты
+        </li>
+      </ul>
+      <button class="get-consultation" onclick="openModal()">Получить бесплатную консультацию!</button>
+    </div>
+  </section>
+
+  <section class="hero">
+    <div class="container">
+      <div class="about-text">
+        <h2>О нас</h2>
+        <p>Консультацию оказывают профессиональные юристы с многолетним судебным опытом. Доверьте решение правовых вопросов профессионалам!</p>
+      </div>
+      <div class="about-image">
+        <img src="./фф/orig (1).jpg" alt="Юрист">
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>© 2025 Юридическая поддержка — Все права защищены</p>
+      <p>Email: info@legalhelp.ru</p>
+    </div>
+  </footer>
+
+  
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">×</span>
+      <h2>Заполните форму для получения консультации</h2>
+      <form>
+        <label for="name">Имя:</label>
+        <input type="text" id="name" name="name" required>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <label for="phone">Телефон:</label>
+        <input type="tel" id="phone" name="phone" required>
+        <button type="submit">Отправить</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

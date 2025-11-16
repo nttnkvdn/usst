@@ -1,0 +1,297 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #4b3521;
+  line-height: 1.6;
+  background-image: url(./фф/orig.jpg); 
+    background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  
+}
+
+header {
+  background-color: #4b3521;
+  color: #fff;
+  padding: 20px 0;
+
+ 
+}
+ 
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  display: inline-block;
+  
+}
+
+nav {
+  float: right;
+}
+
+nav a {
+  color: #fff;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.contact-info {
+  display: flex;
+  align-items: center;
+}
+
+.contact-info a {
+  color: #fff;
+  text-decoration: none;
+  margin-right: 10px;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+.contact-info span {
+  color: #fff;
+}
+
+.hero {
+  padding: 50px 0;
+  text-align: center;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.hero h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.features {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.features li {
+  margin-bottom: 10px;
+}
+
+.features i {
+  color: #4b3521;
+  margin-right: 10px;
+}
+
+.get-consultation {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 24px;
+  background-color: #4b3521;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 4px;
+  transition: background 0.3s ease;
+}
+
+.get-consultation:hover {
+  background-color: #4b3521;
+}
+
+.about {
+  background-color: #f4f4f4;
+  padding: 50px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.about-text {
+  text-align: center;
+  padding: 20px;
+  animation: slideInLeft 1s ease-in-out;
+}
+
+.about-image {
+  text-align: center;
+  animation: slideInRight 1s ease-in-out;
+}
+
+.about-image img {
+  max-width: 100%;
+  height: auto;
+}
+
+footer {
+  background-color: #4b3521;
+  color: #ccc;
+  text-align: center;
+  padding: 30px 0;
+  margin-top: 40px;
+  font-size: 14px;
+}
+
+footer p {
+  margin-bottom: 10px;
+}
+
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0,0,0,0.4);
+}
+
+.modal-content {
+  background-color: #fff;
+  margin: 15% auto;
+  padding: 20px;
+  border: 1px solid #888;
+  width: 80%;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.close {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+
+.modal-content form {
+  display: flex;
+  flex-direction: column;
+}
+
+.modal-content label {
+  margin-bottom: 5px;
+}
+
+.modal-content input {
+  margin-bottom: 10px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.modal-content button {
+  padding: 10px 20px;
+  background-color: #4b3521;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.modal-content button:hover {
+  background-color: #4b3521;
+}
+
+
+.services {
+  padding: 50px 0;
+  
+}
+
+.service-cards {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  
+
+}
+
+.service-card {
+  width: 23%;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.service-card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.service-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.service-card li {
+  margin-bottom: 5px;
+}
+
+.contacts {
+  padding: 50px 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.contact-details {
+  width: 50%;
+  animation: slideInLeft 1s ease-in-out;
+}
+
+.map {
+  width: 50%;
+  animation: slideInRight 1s ease-in-out;
+}
+
+.map iframe {
+  width: 100%;
+  height: 450px;
+}
+
+
+
+
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideInLeft {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(0); }
+}
+
+@keyframes slideInRight {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
